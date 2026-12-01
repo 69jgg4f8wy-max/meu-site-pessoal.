@@ -1,0 +1,166 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FAF8FC;
+    color: #30243A;
+    line-height: 1.7;
+}
+
+header {
+    background-color: #261936;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #D8B8F4;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.inicio {
+    background-color: #EDE3F5;
+    padding: 90px 35px;
+    text-align: center;
+    border-radius: 18px;
+    margin: 35px 0;
+}
+
+.subtitulo, .numero {
+    color: #8156A0;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 42px;
+    margin: 15px 0;
+    color: #382349;
+}
+
+h2 {
+    color: #382349;
+    margin: 12px 0;
+}
+
+.inicio p {
+    max-width: 550px;
+    margin: 10px auto;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #70458C;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    margin-top: 20px;
+}
+
+section:not(.inicio) {
+    padding: 55px 10px;
+}
+
+section > p:not(.numero) {
+    max-width: 750px;
+}
+
+.cards, .lugares {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #E6D9EF;
+    border-radius: 14px;
+    padding: 25px;
+}
+
+.card h3 {
+    color: #70458C;
+    margin-bottom: 10px;
+}
+
+.card a {
+    display: inline-block;
+    color: #70458C;
+    font-weight: bold;
+    margin-top: 15px;
+    text-decoration: none;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+.final {
+    background-color: #261936;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    border-radius: 18px;
+    margin: 30px 0;
+}
+
+.final h2 {
+    color: white;
+}
+
+footer {
+    background-color: #261936;
+    color: #D8B8F4;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .inicio {
+        padding: 60px 20px;
+    }
+}
